@@ -9,8 +9,7 @@ Mi interessa il codice che si riesce a mantenere: test che contano, CI che blocc
 |---|---|---|
 | [**app-ghisa**](https://github.com/alessiopalomba/app-ghisa) | Diario di allenamento con metriche, piani e coach AI | Java 25, Spring Boot 4, Postgres, Docker |
 | [**app-ghisa-ui**](https://github.com/alessiopalomba/app-ghisa-ui) | La sua interfaccia web | React, TypeScript, Vite, Vitest |
-| [**template-spring-app**](https://github.com/alessiopalomba/template-spring-app) | Il modello da cui parto per una nuova app | Maven, JaCoCo, PIT, GitHub Actions |
-| [**platform-infra**](https://github.com/alessiopalomba/platform-infra) | Infrastruttura condivisa tra i progetti | Docker Compose, Kubernetes, CI riusabile |
+| [**platform-infra**](https://github.com/alessiopalomba/platform-infra) | Infrastruttura condivisa tra i progetti | Docker Compose, Postgres, GitHub Actions |
 | [**niente-cookie**](https://github.com/alessiopalomba/niente-cookie) | Rifiuta i banner dei cookie al posto tuo | Estensione Chrome, userscript |
 
 ## Come lavoro
